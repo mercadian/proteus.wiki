@@ -1,1 +1,0 @@
-Welcome to the Proteus documentation! This is where we'll put instructions and guides for setting up and using the machine.
