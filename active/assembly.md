@@ -9,7 +9,7 @@ Users who ordered the **active-cooled conversion kit** should follow this guide.
 
 Below is an image that shows the list of parts for a Proteus active-cooled unit:
 
-![](./images/exploded-view.jpg)
+![](images/active/exploded-view.jpg)
 
 *Note that this picture doesn't include the optional Wi-Fi module and its antenna, though assembly instructions and pictures for them are included in the instructions below.* 
 
