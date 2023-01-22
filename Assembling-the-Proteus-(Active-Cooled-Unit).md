@@ -31,6 +31,8 @@ To assemble the Proteus you will need the following tools:
 - A 2mm (or 5/64") hex wrench / screwdriver bit for the M3 screws
 - (Recommended) a pair of gloves to prevent fingerprints
 - (Recommended) a pair of tweezers to help remove the protective film from the heatsinks
+- Another computer such as a laptop or desktop to flash the Proteus system image to the SSD
+- An **open** NVMe to USB adapter, [such as this one](https://www.amazon.com/dp/B07TG1X4XD)
 
 
 ## Step 1: Add Heatsinks
@@ -108,11 +110,13 @@ Gently press on the heatsink and rock it up and down so that it pushes in-betwee
 
 [[/images/active/ssd-heatsink-6.jpg]]
 
-Once in this position, **firmply press it** down to sandwich the SSD between the steel container and the heatsink as tightly as possible:
+Once in this position, **firmly press it** down to sandwich the SSD between the steel container and the heatsink as tightly as possible:
 
 [[/images/active/ssd-heatsink-7.jpg]]
 
-Finally, connect the SSD to the underside of the Rock in its m.2 slot, and screw an M2x4mm screw into the mounting hole:
+Before connecting it to the Rock, it's important to **flash the Proteus system image** to the SSD now so you don't have to disassemble the whole thing just to flash it later. Please visit the [Flashing the Image](Flashing-the-Image) guide to install the image onto the SSD, then return here when you've flashed it (**before the "Reassembling the Proteus" step**).
+
+Once the image has been flashed, connect the SSD to the underside of the Rock in its m.2 slot, and screw an M2x4mm screw into the mounting hole:
 
 [[/images/active/ssd-heatsink-mounted.jpg]]
 
@@ -336,4 +340,6 @@ The front of the Proteus should now look like this:
 
 [[/images/active/top-4.jpg]]
 
-And with that, your Proteus is completely assembled! Congratulations! You're ready to begin working with the device. Please see the [Getting Started](Getting-Started-with-the-Proteus) guide to power it on, set it up, and start staking.
+And with that, your Proteus is completely assembled! Congratulations! You're ready to begin working with the device. Please start by ensuring the machine can boot from the NVMe SSD - follow the "**(Conversion Kits Only) Update the Bootloader to Boot from NVMe**" step in the [Flashing the Image](Flashing-the-Image) guide.
+
+Once that's done, visit the [Getting Started](Getting-Started-with-the-Proteus) guide to power it on, set it up, and start staking.
