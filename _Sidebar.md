@@ -5,6 +5,7 @@ Proteus Documentation
 
 - [Introduction / FAQs](Home)
 - [Getting Started](Getting-Started-with-the-Proteus)
+- [Flashing the Image](Flashing-the-Image)
 
 
 ### Active-Cooled Unit
