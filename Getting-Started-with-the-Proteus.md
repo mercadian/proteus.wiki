@@ -153,27 +153,23 @@ wlP2p33s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 ```
 
 This shows your Proteus's **network connections** and its **IP address**.
-- The `enP4p65s0` entry is the **hardwired Ethernet adapter**.
-- The `wlP2p33s0` entry is the **Wi-Fi card**.
+- The IP address for each device is next to the `inet` label.
+- The `enP4p65s0` entry is the **hardwired Ethernet adapter**. Its IP is `192.168.1.241`.
+- The `wlP2p33s0` entry is the **Wi-Fi card**. Its IP is `192.168.1.236`.
 - The names of your devices might not be the same as mine, but Ethernet will always start with `enP` and Wi-Fi will always stard with `wlP`.
-
-This shows your Proteus's **local IP address**. You want to use the value next to `inet`. In the example above:
-
-- The hardwired Ethernet connection's IP is `192.168.1.241`.
-- The Wi-Fi connection's IP is `192.168.1.236`.
 
 If anything ever changes with your network, you can always come back and use this command to find the IP address of your machine.
 
 
 ## Connecting over SSH
 
-**NOTE: if you don't want to use a remote connection and prefer to maintain your Proteus with a local monitor and keyboard attached at all times, you can skip this step.**
+**NOTE: if you don't want to use a remote connection and prefer to maintain your Proteus with a local monitor and keyboard attached at all times, you can disable SSH and skip this step.**
 
 Now that you have your Proteus's IP address, you don't need to use the local monitor and keyboard anymore if you don't want to. You can connect to the Proteus remotely, such as from your laptop or desktop, by using the **Secure Shell (`ssh`)** protocol.
 
 If you're not familiar with `ssh`, the Rocket Pool documentation has [an excellent guide that walks you through how to configure and use it](https://docs.rocketpool.net/guides/node/ssh.html). Please visit that guide first, and come back when you've successfully remotely connected to your Proteus via `ssh`.
 
-Before continuing, please **carefully follow [Rocket Pool's SSH security setup documentation](https://docs.rocketpool.net/guides/node/securing-your-node.html#essential-keep-your-client-machine-secure)** - the section titled "Secure your SSH Access"" **only**. This will help ensure your remote connection is as secure as possible.
+An SSH server is installed on the Proteus automatically so you can connect to it right away. However, before continuing, please **carefully follow [Rocket Pool's SSH security setup documentation](https://docs.rocketpool.net/guides/node/securing-your-node.html#essential-keep-your-client-machine-secure)** to secure the SSH server since doing so needs to be done by you once the Proteus is safely in your hands. You need to follow the section titled "Secure your SSH Access"" **only**. This will help ensure your remote connection is as secure as possible.
 
 **NOTE**: the sections that come *after* the "Secure your SSH Access" section have **already been done**. The Proteus comes out-of-the-box with the firewall, automatic updates, and brute-force protection already installed. The only thing you need to do is follow the "Secure your SSH Access" guide.
 
