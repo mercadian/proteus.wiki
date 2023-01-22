@@ -156,7 +156,7 @@ This shows your Proteus's **network connections** and its **IP address**.
 - The IP address for each device is next to the `inet` label.
 - The `enP4p65s0` entry is the **hardwired Ethernet adapter**. Its IP is `192.168.1.241`.
 - The `wlP2p33s0` entry is the **Wi-Fi card**. Its IP is `192.168.1.236`.
-- The names of your devices might not be the same as mine, but Ethernet will always start with `enP` and Wi-Fi will always stard with `wlP`.
+- The names of your devices might not be the same as mine, but Ethernet will always start with `enP` and Wi-Fi will always start with `wlP`.
 
 If anything ever changes with your network, you can always come back and use this command to find the IP address of your machine.
 
