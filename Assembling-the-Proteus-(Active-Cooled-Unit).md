@@ -11,7 +11,9 @@ Below is an image that shows the list of parts for a Proteus active-cooled unit:
 
 [[/images/active/exploded-view.jpg]]
 
-*Note that this picture doesn't include the included Ethernet cable or the optional Wi-Fi card and its antenna, though assembly instructions and pictures for the Wi-Fi card and antenna are included in the instructions below.* 
+*Note that this picture doesn't include the included Ethernet cable or the optional Wi-Fi card and its antenna, though assembly instructions and pictures for the Wi-Fi card and antenna are included in the instructions below.*
+
+*Note: if you purchased a **conversion kit**, the Rock 5B, SSD, Wi-Fi components, and power supply will not be included; it's assumed you have your own of each one.*
 
 The screws included are as follows:
 
@@ -65,7 +67,7 @@ Place the fan mount over the CPU, ensuring the fan's cable is coming from the **
 
 [[/images/active/fan-mount-alignment.jpg]]
 
-Flip the Rock over and fasten the fan mount to the board using four of the M3x8mm screws:
+Flip the Rock over and fasten the fan mount to the board using four of the M3x8mm screws as shown below. **Do not overtighten** the screws; remember you're screwing into tapped plastic, not metal. Tightening too hard will strip the threads.
 
 [[/images/active/fan-mount-screws.jpg]]
 
@@ -187,7 +189,7 @@ Now, remove the protective rubber cover from the antenna connector. This will ex
 
 Once the connector has been exposed, carefully connect it to the Wi-Fi module by following these guidelines:
 
-- Connect it to the slot `2`, which has the word `MAIN` with a white arrow pointing to it as shown in the picture below.
+- Connect it to slot `2`, which has the word `MAIN` with a white arrow pointing to it as shown in the picture below.
 - Push firmly (you may need to use a small tool or your fingernail) until you hear a "click" and the top of the connector is parallel with the rest of the card.
 - Connect it so the cable comfortably rests between the mounting screw and the body of the Wi-Fi chip, as shown in the picture.
 
@@ -231,3 +233,57 @@ The Wi-Fi card and antenna are now properly installed.
 
 
 ## Step 7: Fastening the Rock to the Case Bottom
+
+It's time to connect the Rock to the bottom of the Proteus case - you're almost done!
+
+**NOTE: The pillars in the back of the case bottom are delicate. Please be gentle when following this step - using too much force will shear them off the rest of the case!**
+
+Start by gently lowering the Rock down into the case at an angle, as shown in the picture below. The important thing is that the unused HDMI-in port lines up with the notch in the case wall, as highlighted. We use that port to ensure proper alignment of the Rock with the rest of the case.
+
+[[/images/active/case-1.jpg]]
+
+Ensure the RTC battery is out of the way - it should not be beneath the SSD or come between the Rock and the mounting pegs. It should naturally want to rest in the back of the case unless you've taped it to the board; just make sure it's out of the way of all of the other components before continuing. An example is shown below.
+
+At this point, the Rock will likely be resting on one of the pillars in the back such as the one shown below that separates the two HDMI ports. **This is expected**. The Proteus case is printed with tight tolerances to ensure a good fit and proper airflow.
+
+[[/images/active/case-2.jpg]]
+
+Using your thumb on the USB connectors, **gently** rock the board forward and backward until the pillars flex enough to allow it to drop down to the next one:
+
+[[/images/active/case-3.jpg]]
+
+The board should have cleared the HDMI-HDMI pillar, and now rest on the one that separates the USB-C power connector and left HDMI connector:
+
+[[/images/active/case-4.jpg]]
+
+Continue gently squeezing and rocking the board and case until it slips below this pillar, and comes to a rest on the four mounting pegs:
+
+[[/images/active/case-5.jpg]]
+
+Each connector should now be flush on the bottom of the corresponding slots, so the pillars fit cleanly between them:
+
+[[/images/active/case-6.jpg]]
+
+Before fastening the Rock to the case bottom, give the power button a quick test. While pushing the board forward to the front of the case using the Ethernet port, try pressing the power button with your thumb. You should feel it "engage" with the actual power button on the Rock, offering some tactile feedback and a clicking sound:
+
+[[/images/active/case-7.jpg]]
+
+If you can't feel it activate, or if the case's power button extension bottoms out without contacting the actual power button on the Rock, please let us know in the Rocket Pool Discord's support channel.
+
+If it does engage properly, you can now mount the Rock to the case. Fasten four M3x8mm screws into the mounting holes marked in the picture below. **Use one hand to gently push the Rock forward while fastening the first two screws to ensure it's as far forward as possible for maximum engagement with the power button.**
+
+[[/images/active/case-8.jpg]]
+
+Once the screws have been fastened, your Proteus should look like this:
+
+[[/images/active/case-9.jpg]]
+
+Before finishing assembly, test the case's power button extension again to ensure it engages with the actual power button properly and you can feel it click:
+
+[[/images/active/case-10.jpg]]
+
+If it can, you've successfully installed the Rock into the case bottom!
+
+
+## Step 8: Connecting the Front Panel
+
