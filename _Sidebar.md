@@ -4,14 +4,14 @@ Proteus Documentation
 =====================
 
 - [Introduction / FAQs](Home)
-- [Getting Started](getting-started)
+- [Getting Started](Getting-Started-with-the-Proteus)
 
 
 ### Active-Cooled Unit
-* [Overview](active-overview)
-* [Assembly](active-assembly)
+* [Overview](Active-Cooled-Unit-Overview)
+* [Assembly](Assembling-the-Proteus-(Active-Cooled-Unit))
 
 
 ### Passive-Cooled Unit
-* [Overview](passive-overview)
-* [Assembly](passive-assembly)
+* [Overview](Passive-Cooled-Unit-Overview)
+* [Assembly](Assembling-the-Proteus-(Passive-Cooled-Unit))
