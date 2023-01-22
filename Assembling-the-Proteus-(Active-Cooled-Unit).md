@@ -1,4 +1,4 @@
-# Assembling the Proteus
+# Assembling the Proteus (Active-Cooled Unit)
 
 This guide will walk you through the complete process of assembling a Proteus active-cooled unit from the raw parts.
 
