@@ -23,7 +23,7 @@ Tech specs below:
 
 For a quick overview and look at the options, check out our announcement video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zNbWo6o7kmM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[![Proteus Announcement](http://img.youtube.com/vi/zNbWo6o7kmM/0.jpg)](http://www.youtube.com/watch?v=zNbWo6o7kmM "The Proteus is Ready for Reservations!")
 
 
 ## Who is Building It?
