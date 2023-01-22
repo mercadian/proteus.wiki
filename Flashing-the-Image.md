@@ -53,7 +53,7 @@ Once checked, press the **Select (1)** button and you will be returned to this s
 
 [[/images/flash/balena-4.jpg]]
 
-Click **Flash!** to begin flashing the image. You will see this warning prompt indicating that the drive you've selected is larger than balenaEtcherS expected, as discussed earlier. **This is expected.**
+Click **Flash!** to begin flashing the image. You will see this warning prompt indicating that the drive you've selected is larger than balenaEtcher expected, as discussed earlier. **This is normal.**
 
 [[/images/flash/balena-5.jpg]]
 
