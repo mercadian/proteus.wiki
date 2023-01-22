@@ -162,3 +162,72 @@ When all four connectors have been inserted onto the pins, they should look like
 
 
 ## Step 6 (Optional): Attach the Wi-Fi Card and Antenna
+
+If you ordered a Wi-Fi card with your Proteus, you should connect it now. The card and antenna will look like this:
+
+[[/images/active/wifi-components.jpg]]
+
+The Wi-Fi card will go into the m.2 slot on the **top** of the board, right next to the RTC battery connector.
+
+Start by removing the protective film from the M2 screw boss for the Wi-Fi card on the Rock:
+
+[[/images/active/wifi-mount-film.jpg]]
+
+Now, insert the Wi-Fi card into the m.2 slot. To do this you will need to insert it at an angle, as shown in the picture below:
+
+[[/images/active/wifi-insert.jpg]]
+
+Ensure that you've pushed it all the way in, so the exposed pins are well-recessed into the slot. Once you've inserted it properly, gently push down on the Wi-Fi card to make it level with the Rock 5B and insert an M2x4mm or M2x5mm screw into the screw boss to secure the card in place:
+
+[[/images/active/wifi-screwed.jpg]]
+
+Now, remove the protective rubber cover from the antenna connector. This will expose the connector. **Be careful with this connector as it is very small and delicate.**
+
+[[/images/active/wifi-antenna-cover.jpg]]
+
+Once the connector has been exposed, carefully connect it to the Wi-Fi module by following these guidelines:
+
+- Connect it to the slot `2`, which has the word `MAIN` with a white arrow pointing to it as shown in the picture below.
+- Push firmly (you may need to use a small tool or your fingernail) until you hear a "click" and the top of the connector is parallel with the rest of the card.
+- Connect it so the cable comfortably rests between the mounting screw and the body of the Wi-Fi chip, as shown in the picture.
+
+[[/images/active/wifi-1.jpg]]
+
+How exactly you position the antenna and where you put it is entirely up to you; if you want to stick it to the top of the case or even outside of the case and onto a nearby wall in the name of getting a better signal, you are welcome to do so. We've described the process we use to position the antenna so that it's cleanly contained within the case below. You're welcome to follow it, or do your own thing.
+
+In our positioning process, we wrap the cable around the Rock several times and attach it to the fan. The first point where the antenna goes from the top of the board to the bottom is called "Pt. A" in the picture above. Flip the Rock over, exposing its underside, and pull the cable from Pt. A to the SSD screw boss. We call that Pt. B:
+
+[[/images/active/wifi-2.jpg]]
+
+Now flip the Rock right-side up and pull the cable from Pt. B, across the top of the board (using the four POE hat pins as a guide, so it goes through them), and to the left of the RTC battery connector. We'll call that Pt. C:
+
+[[/images/active/wifi-3.jpg]]
+
+Flip the Rock upside-down again, and pull the cable from Pt. C around the SSD screw again, called Pt. D:
+
+[[/images/active/wifi-4.jpg]]
+
+Flip the Rock right-side up and repeat the previous step you did on top of the board, going from Pt. D to the left of the RTC battery connector, called Pt. E:
+
+[[/images/active/wifi-5.jpg]]
+
+Flip the Rock upside-down again and this time, go from Pt. E to the top-right mounting hole, called Pt. F. At this point the cable should run out of slack:
+
+[[/images/active/wifi-6.jpg]]
+
+Here's what the top of the board will look like now:
+
+[[/images/active/wifi-7.jpg]]
+
+Remove the protective film from the back of the antenna, exposing the black adhesive pad underneath it:
+
+[[/images/active/wifi-film.jpg]]
+
+Finally, connect this to the back of the fan, pushing firmly to ensure it is well adhered:
+
+[[/images/active/wifi-complete.jpg]]
+
+The Wi-Fi card and antenna are now properly installed.
+
+
+## Step 7: Fastening the Rock to the Case Bottom
