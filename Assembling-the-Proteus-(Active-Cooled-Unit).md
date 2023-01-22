@@ -287,3 +287,53 @@ If it can, you've successfully installed the Rock into the case bottom!
 
 ## Step 8: Connecting the Front Panel
 
+The front panel contains the power and activity LEDs. It also hosts the connectors that go to the board and to the fan, which will be connected via the fan cable and front panel cable. We recommend routing these counter-clockwise to ensure a good fit, as shown with the magenta arrows below:
+
+[[/images/active/fp-1.jpg]]
+
+Start by connecting the fan cable to the `FAN` header of the front panel. The connector is keyed, so it will only fit in one way (the plastic tabs will be on the left side) as shown below:
+
+[[/images/active/fp-2.jpg]]
+
+Next, connect the front panel cable to the `INPUT` header. From top to bottom, the correct orientation is:
+- BLACK (ground)
+- RED (5v)
+- YELLOW (3.3v)
+- GREEN (activity)
+
+The connectors on the front panel cable all have one side with flat black plastic, and one side with an opening that exposes metal test slots. The opening should be facing the fan connector, so the outside is flat black plastic as shown in the picture below:
+
+[[/images/active/fp-3.jpg]]
+
+Push each connector all the way forward, so it's flush against the black plastic base of the pins.
+
+Now, slip the front panel into the slot on the case bottom. The sides of the front panel are angled (and there is a corresponding angle on the case), so it should slip and lock into position automatically:
+
+[[/images/active/fp-4.jpg]]
+
+Firmly push it all the way down so that the top of it is level with the top of the case bottom:
+
+[[/images/active/fp-5.jpg]]
+
+With the front panel installed, all that's left to do is put the top of the case on.
+
+
+## Step 9: Attaching the Case Top
+
+Start by snapping the case top onto the **front** of the case bottom. It will naturally rest at an angle, as shown below:
+
+[[/images/active/top-1.jpg]]
+
+**Slowly** rock the top back and forth until it slips into the grooves along the sides of the case and comes to rest flush with the lip around the case bottom:
+
+[[/images/active/top-2.jpg]]
+
+The case top should now rest on all of the pillars in the back, forming closed slots for each of the ports:
+
+[[/images/active/top-3.jpg]]
+
+The front of the Proteus should now look like this:
+
+[[/images/active/top-4.jpg]]
+
+And with that, your Proteus is completely assembled! Congratulations! You're ready to begin working with the device. Please see the [Getting Started](Getting-Started-with-the-Proteus) guide to power it on, set it up, and start staking.
