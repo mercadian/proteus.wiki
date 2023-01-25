@@ -28,9 +28,17 @@ For a quick overview and look at the options, check out our announcement video:
 
 ## Who is Building It?
 
-The Proteus is designed, assembled, and tested by us at Mercadian Systems. We're part of the Rocket Pool development team. We maintain the [Smartnode stack](https://github.com/rocket-pool/smartnode-install/releases) and the [Rocket Pool guides](https://docs.rocketpool.net/guides/).
+The Proteus is designed, assembled, and tested by Joe Clapis - the founder of Mercadian Systems and a senior blockchain engineer with Rocket Pool. He maintains the [Smartnode stack](https://github.com/rocket-pool/smartnode-install/releases) and the [Rocket Pool guides](https://docs.rocketpool.net/guides/).
 
-While we are on the Rocket Pool development team, the Proteus is **not** an official project endorsed by Rocket Pool itself - it's just a passion project we maintain in response to a lot of community demand for a staking machine that's easy to use, low-cost, efficient, and comes with everything you need to run a Rocket Pool node pre-installed and ready to go.
+Mercadian's founding principals are:
+
+1. The Ethereum blockchain and its accompanying Beacon chain are important, valuable technologies but only as long as they stay decentralized.
+1. The best way to improve that decentralization is to help foster more independent home stakers.  
+1. The best way to foster home stakers is to make staking easier by giving them tools that do the heavy-lifting for them.
+1. The best tools for that job are small, affordable, energy efficient computers that can run the software just as well as professional node operators.
+1. Our job is to provide those tools. 
+
+While Mercadian Systems does share some ties with Rocket Pool and its "Anyone can be a Node Operator" ethos, the Proteus is **not** an official project endorsed by Rocket Pool itself - it's just a passion project we run in response to a lot of community demand for a staking machine that's easy to use, low-cost, efficient, and comes with everything you need to run a Rocket Pool node pre-installed and ready to go.
 
 
 ## How Do I Get One?
