@@ -77,10 +77,9 @@ You can now exit balenaEtcher, unmount the SSD (if it was mounted automatically)
 Now that the image has been written, you can reinstall the SSD onto the Proteus. This is simply the reverse process from the removal guide prior - follow the assembly guide for your machine to connect and secure the SSD with an M2 screw, reconnect the Proteus to your case's bottom, and finish reassembling the complete case.
 
 
+## (Conversion Kits Only) Update the Bootloader and RTC
 
-## (Conversion Kits Only) Update the Bootloader to Boot from NVMe
-
-If you're using a conversion kit and you haven't already done so, you should now flash the bootloader onto the Rock 5B's built-in SPI storage so the machine can boot directly from the NVMe SSD.
+If you're using a conversion kit and you haven't already done so, you should now flash the bootloader onto the Rock 5B's built-in SPI storage so the machine can boot directly from the NVMe SSD. You should also ensure the real-time clock (RTC) is set up with the current time.
 
 **NOTE: full Proteus units already have this step done out of the box. You don't need to do it again.**
 
@@ -116,8 +115,17 @@ Follow these steps to flash the bootloader:
     sync
     ```
     This will take a few minutes to complete.
-10. You can now shut the Proteus down (e.g., with `sudo shutdown -h now`) and remove the microSD card. It is now able to boot from the NVMe SSD, so you can follow the next steps below normally. 
+10. Once that's done, update the RTC's time:
+    ```
+    sudo hwclock -w
+    ```
+11. Now, verify that the RTC clock agrees with the system clock:
+    ```
+    sudo hwclock -r && date
+    ```
+    These should both report the same timestamp, though in slightly different formats.
 
+12. You can now shut the Proteus down (e.g., with `sudo shutdown -h now`) and remove the microSD card. It is now able to boot from the NVMe SSD, so you can follow the next steps below normally. 
 
 
 ## Next Steps
