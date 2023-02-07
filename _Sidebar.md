@@ -11,7 +11,7 @@ Proteus Documentation
 ### Active-Cooled Unit
 * [Overview](Active-Cooled-Unit-Overview)
 * [Assembly](Assembling-the-Proteus-(Active-Cooled-Unit))
-- [Fixing the SSD Mount](Fixing-the-SSD-Mount) (for ACN100 and ACW100 models)
+* [Fixing the SSD Mount](Fixing-the-SSD-Mount) (for ACN100 and ACW100 models)
 
 
 ### Passive-Cooled Unit
