@@ -2,7 +2,7 @@
 
 This guide will walk you through the process of setting up your Proteus for the first time, connecting it to your network, registering with Rocket Pool, and starting your Ethereum staking adventure.
 
-If you purchased one of the **conversion kits** instead of a complete unit, please see the **assembly guide** for the [active-cooled unit](Assembling-the-Proteus-(Active-Cooled-Unit)) or the [passive-cooled unit](Assembling-the-Proteus-(Passive-Cooled-Unit)) first before following this guide.
+If you purchased one of the **conversion kits** instead of a complete unit, please see the [assembly guide](Assembling-the-Proteus-(v1.2)) first before following this guide.
 
 ---
 

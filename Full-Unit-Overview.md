@@ -1,8 +1,8 @@
-# Active-Cooled Unit Overview
+# Full Unit Overview
 
-This guide shows a general overview of the physical details for the active-cooled case (model MSPR-ACxxxx).
+This guide shows a general overview of the physical details for the full unit (model MSPR-ACxxxx).
 
-For assembly and disassembly instructions, see the respective pages.
+For assembly and disassembly instructions, see the respective pages based on your model number.
 
 
 ## Components
@@ -13,9 +13,12 @@ Each active-cooled unit consists of the following components:
 - An [SK Hynix P31 Gold 2TB NVMe Solid-State Drive (SSD)](https://ssd.skhynix.com/gold_p31/) with an accompanying heatsink
 - A [Noctua NF-A4x20](https://noctua.at/en/products/fan/nf-a4x20-5v) silent fan
 - Additional heatsinks on the RAM, power conversion, and Ethernet chips
-- An [Intel 7265NGW](https://www.intel.com/content/www/us/en/products/sku/83635/intel-dual-band-wirelessac-7265/specifications.html) Wi-Fi / Bluetooth card and antenna *(optional)*
+- An *optional* Wi-Fi / bluetooth card, one of the following:
+  - An [Intel 7265NGW](https://www.intel.com/content/www/us/en/products/sku/83635/intel-dual-band-wirelessac-7265/specifications.html)
+  - A [Raxda A8](https://www.okdo.com/wp-content/uploads/2022/11/Radxa-Wireless-Module-A8-Product-Brief-v0.8.pdf)
 - A battery for the onboard real-time clock (RTC)
 - The Proteus Front Panel with power and activity LED indicators
+- *(For v1.2 and higher)* a USB-micro debugging port with access to the serial console and bootloader log
 - A customizable aluminum **vanity plate**
 - A 3D-printed PLA case
 - A 12v power supply with a barrel-plug-to-USB-C adapter

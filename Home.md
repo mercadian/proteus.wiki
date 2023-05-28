@@ -17,7 +17,7 @@ Tech specs below:
 - RAM: 16 GB of onboard LPDDR4x
 - SSD: [SK Hynix P31 Gold 2TB NVMe](https://ssd.skhynix.com/gold_p31/)
 - Networking: 1x 2.5 GbE ethernet port (Wi-Fi and Bluetooth are optional)
-- Active or passive cooling chassis options
+- Noctua NF-A4x20 silent fan
 - Personalizable vanity plate on the front - make your node unique!
 - Power draw: 5-10w
 
@@ -48,6 +48,6 @@ Easy! While we work on a more formal storefront website, you can use [this Googl
 
 ## I Just Received Mine - How Do I Set it Up?
 
-If you bought an **active-cooled unit** or a **passive-cooled unit**, please visit the [Getting Started](Getting-Started-with-the-Proteus) guide.
+If you bought a **full unit**, please visit the [Getting Started](Getting-Started-with-the-Proteus) guide.
 
-If you bought a conversion kit, please visit the [active-cooled assembly guide](Assembling-the-Proteus-(Active-Cooled-Unit)) or the [passive-cooled assembly guide](Assembling-the-Proteus-(Passive-Cooled-Unit)) depending on which kit you bought.
+If you bought a **conversion kit**, please visit the [active-cooled assembly guide](Assembling-the-Proteus-(v1.2)).

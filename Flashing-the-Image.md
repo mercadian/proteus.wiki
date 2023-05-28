@@ -9,7 +9,7 @@ If you'd like to reflash the image onto your SSD, this guide will walk you throu
 
 To reflash the image, you'll need the following:
 - Another computer such as a laptop or desktop
-- An **open** NVMe to USB adapter, [such as this one](https://www.amazon.com/dp/B07TG1X4XD) if using an **active-cooled case**, or a **closed** NVMe to USB adapter (or one with a heatsink) [such as this one](https://www.amazon.com/dp/B07MNFH1PX) if using a **passive-cooled case**
+- An **open** NVMe to USB adapter, [such as this one](https://www.amazon.com/dp/B07TG1X4XD)
 - A 1.5mm (or 1/16") hex wrench / screwdriver bit for the M2 screws
 - A 2mm (or 5/64") hex wrench / screwdriver bit for the M3 screws
 - (Recommended) a pair of gloves to prevent fingerprints
@@ -18,9 +18,9 @@ To reflash the image, you'll need the following:
 
 ## Removing the SSD
 
-Start by following the assembly guides in reverse (for the [active-cooled](Assembling-the-Proteus-(Active-Cooled-Unit)) or [passive-cooled](Assembling-the-Proteus-(Passive-Cooled-Unit)) units respectively). You'll need to perform the following steps:
+Start by following the assembly guides in reverse (e.g., for [v1.2 units](Assembling-the-Proteus-(v1.2)); pick the guide for your unit version). You'll need to perform the following steps:
 
-- Remove the case top (active-cooled unit) / front panel (passive-cooled unit)
+- Remove the case top
 - Unmount the Rock from the case bottom by unscrewing the four M3 screws
 - Remove the SSD from the Rock by unscrewing the M2 screw holding it in place
 

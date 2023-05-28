@@ -1,13 +1,15 @@
-# Assembling the Proteus (Active-Cooled Unit)
+# Assembling the Proteus (v1.0)
 
-This guide will walk you through the complete process of assembling a Proteus active-cooled unit from the raw parts.
+This guide will walk you through the complete process of assembling a Proteus from the raw parts.
 
-Users who ordered the **active-cooled conversion kit** should follow this guide. Users who ordered a regular **active-cooled unit** won't need to follow these steps because the unit comes fully-assembled, but they may find it useful if they ever need to disassemble it to perform maintenance.
+Users who ordered the **conversion kit** should follow this guide. Users who ordered a **full unit** won't need to follow these steps because the unit comes fully-assembled, but they may find it useful if they ever need to disassemble it to perform maintenance.
+
+**NOTE: This guide is meant for users who have the v1.0 case (serial numbers MSPR-ACN10x or MSPR-ACW10x).**
 
 
 ## List of Parts
 
-Below is an image that shows the list of parts for a Proteus active-cooled unit:
+Below is an image that shows the list of parts for a Proteus:
 
 [[/images/active/exploded-view.jpg]]
 
@@ -131,7 +133,7 @@ Connect the RTC battery plug into the RTC battery header on the left side of the
 
 Don't worry about getting the cable polarity right; the connector is keyed, so there's only one way it will actually fit into the plug.
 
-If you like, you can use some electrical tape to fasten the battery to the underside of the Rock but this isn't strictly necessary.
+If you like, you can use some double-sided tape to fasten the battery to the underside of the Rock but this isn't strictly necessary.
 
 
 ## Step 5: Attach the Front Panel Cable to the GPIO Pins

@@ -2,7 +2,7 @@
 
 ## **NOTE**
 
-This guide is intended for users with model numbers **MSPR-ACN100** and **MSPR-ACW100** *only*. If you have a passive-cooled unit or an active-cooled unit with a newer model number, you do not need to worry about this issue as your unit came with the fix already installed.
+This guide is intended for users with model numbers **MSPR-ACN100** and **MSPR-ACW100** *only*. If you have a unit with a newer model number, you do not need to worry about this issue as your unit came with the fix already installed.
 
 ---
 
