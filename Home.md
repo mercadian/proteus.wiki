@@ -50,4 +50,4 @@ Easy! While we work on a more formal storefront website, you can use [this Googl
 
 If you bought a **full unit**, please visit the [Getting Started](Getting-Started-with-the-Proteus) guide.
 
-If you bought a **conversion kit**, please visit the [active-cooled assembly guide](Assembling-the-Proteus-(v1.2)).
+If you bought a **conversion kit**, please visit the [assembly guide](Assembling-the-Proteus-(v1.2)).

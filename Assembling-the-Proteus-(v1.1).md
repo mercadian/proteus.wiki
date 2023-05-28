@@ -173,7 +173,7 @@ When all four connectors have been inserted onto the pins, they should look like
 
 If you ordered a Wi-Fi card with your Proteus, you should connect it now. The card and antenna will look like this:
 
-[[/images/active/wifi-components.jpg]]
+[[/images/active/wifi-components-1.1.jpg]]
 
 The Wi-Fi card will go into the m.2 slot on the **top** of the board, right next to the RTC battery connector.
 
