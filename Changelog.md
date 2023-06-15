@@ -10,6 +10,10 @@ For example, "`MSPR-ACN120`" means:
 - `120`: Unit v1.2.0
 
 
+## v1.2.1
+- Started using GPIO and Indicator boards manufactured by a different supplier.
+
+
 ## v1.2.0
 
 - Added the GPIO board, which provides access to the UART debug terminal via USB micro and connects to the front panel with an off-the-shelf cable for faster assembly.
